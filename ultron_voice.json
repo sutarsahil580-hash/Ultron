@@ -1,0 +1,93 @@
+{
+  "enabled": true,
+  "kokoro_voice": "am_michael",
+  "speed": 0.9,
+  "pitch": {
+    "semitones": -5.0,
+    "preserve_formants": false
+  },
+  "eq": {
+    "enabled": true,
+    "highpass_enabled": false,
+    "highpass_hz": 65.0,
+    "low_shelf_hz": 90.0,
+    "low_shelf_db": 3.0,
+    "bass_peak_hz": 180.0,
+    "bass_peak_db": 2.0,
+    "low_mid_hz": 350.0,
+    "low_mid_db": -3.0,
+    "presence_hz": 2500.0,
+    "presence_db": -2.0,
+    "high_shelf_hz": 8000.0,
+    "high_shelf_db": -4.0
+  },
+  "compression": {
+    "enabled": true,
+    "threshold_db": -18.0,
+    "ratio": 4.0,
+    "attack_ms": 5.0,
+    "release_ms": 120.0,
+    "makeup_db": 3.0
+  },
+  "metallic": {
+    "enabled": true,
+    "saturation_drive": 1.3,
+    "saturation_drive_db": 8.0,
+    "saturation_mix": 0.11,
+    "exciter_mix": 0.0,
+    "comb_ms": 3.7,
+    "comb_feedback": 0.22,
+    "comb_mix": 0.0
+  },
+  "growl": {
+    "enabled": true,
+    "semitones": -12.0,
+    "mix": 0.18,
+    "low_shelf_hz": 100.0,
+    "low_shelf_db": 4.0,
+    "high_shelf_hz": 1500.0,
+    "high_shelf_db": -8.0,
+    "drive_db": 12.0
+  },
+  "echo": {
+    "enabled": false,
+    "delay_ms": 110.0,
+    "feedback": 0.12,
+    "wet": 0.07
+  },
+  "reverb": {
+    "enabled": true,
+    "decay_s": 0.45,
+    "predelay_ms": 18.0,
+    "room_size": 0.25,
+    "damping": 0.5,
+    "wet": 0.1,
+    "dry": 0.9,
+    "highpass_hz": 180.0,
+    "lowpass_hz": 6500.0
+  },
+  "limiter": {
+    "enabled": true,
+    "ceiling_db": -0.175478486150103,
+    "knee_db": 3.0
+  },
+  "latency": {
+    "first_phrase_chars": 72,
+    "phrase_chars": 160,
+    "flush_ms": 180.0,
+    "min_words": 4,
+    "cpu_threads": 8,
+    "trace_enabled": true,
+    "punctuation_grace_ms": 20.0,
+    "parallel_dsp": true
+  },
+  "speech": {
+    "trim_boundary_silence": true,
+    "threshold_db": -55.0,
+    "lead_ms": 20.0,
+    "tail_ms": 90.0,
+    "fade_ms": 4.0,
+    "cache_entries": 8,
+    "cache_max_chars": 100
+  }
+}

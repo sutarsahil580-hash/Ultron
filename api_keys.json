@@ -1,0 +1,52 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "",
+    "hud_style": "face",
+    "providers": {
+        "creds": {
+            "whisper@local": {
+                "backend": "local",
+                "base_url": "",
+                "api_key": "",
+                "catalog": "local",
+                "model": "base",
+                "device": "cpu",
+                "language": "English",
+                "download_root": ""
+            },
+            "openai_compat@gemini": {
+                "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+                "model": "gemini-3.5-flash",
+                "max_tools": "",
+                "max_tool_chars": "",
+                "catalog": "gemini",
+                "api_key": "",
+                "vision": ""
+            },
+            "kokoro@kokoro": {
+                "catalog": "kokoro"
+            },
+            "piper@piper": {
+                "catalog": "piper",
+                "voice": "ar_JO-kareem-low",
+                "follow_language": "1",
+                "speed": "1.0"
+            },
+            "kokoro": {
+                "enabled": "1"
+            }
+        },
+        "mode": "gemini_ultron",
+        "pipeline": {
+            "stt": "whisper@local",
+            "llm": "openai_compat@gemini",
+            "tts": "kokoro"
+        },
+        "sidecar": "",
+        "sidecar_first": false,
+        "coding": "",
+        "ultron_voice": "deep_vocal_metallic"
+    },
+    "assistant_name": "ULTRON"
+}
